@@ -10,6 +10,7 @@
 /MWJ_2027_Record/[Bb]uilds/
 /MWJ_2027_Record/[Ll]ogs/
 /MWJ_2027_Record/[Uu]ser[Ss]ettings/
+/MWJ_2027_Record/Library
 *.log
 
 # MemoryCaptures can get excessive in size.
@@ -73,3 +74,4 @@ crashlytics-build.properties
 # Temporary auto-generated Android Assets
 /MWJ_2027_Record/[Aa]ssets/[Ss]treamingAssets/aa.meta
 /MWJ_2027_Record/[Aa]ssets/[Ss]treamingAssets/aa/*
+
